@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_legal_entities",
+  "info": { "displayName": "Legal Entity", "icon": "university", "description": "Entité tri-juridictionnelle (Foundation ADGM / Ventures Ltd CFC / Labs SARL Maroc)" },
+  "options": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "jurisdiction": { "type": "enumeration", "enum": ["adgm", "cfc", "maroc-ohada"], "required": true },
+    "regulatoryRegime": { "type": "string" },
+    "description": { "type": "text" },
+    "registrationNumber": { "type": "string" },
+    "registeredAddress": { "type": "text" }
+  }
+}

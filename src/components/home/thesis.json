@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_home_thesis_blocks",
+  "info": { "displayName": "Thesis Section", "icon": "lightbulb", "description": "Section §02 thèse — StatBlocks 30% / <5% (source B)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// VISION · 02" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" },
+    "stats": { "type": "component", "repeatable": true, "component": "home.metric", "min": 1, "max": 4 }
+  }
+}

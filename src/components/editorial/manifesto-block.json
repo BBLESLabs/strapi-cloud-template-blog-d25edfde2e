@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_editorial_manifesto_blocks",
+  "info": { "displayName": "Manifesto Block", "icon": "quote-left", "description": "Bloc manifeste — italique gras centré couleur pilier (Charte v3)" },
+  "options": {},
+  "attributes": {
+    "body": { "type": "text", "required": true },
+    "pillar": { "type": "enumeration", "enum": ["mansa", "dao", "rwa", "ketzal", "launchlab", "neutral"], "default": "mansa" },
+    "attribution": { "type": "string" }
+  }
+}

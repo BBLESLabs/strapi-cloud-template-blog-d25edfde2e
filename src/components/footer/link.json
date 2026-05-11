@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_footer_links",
+  "info": { "displayName": "Footer Link", "icon": "link", "description": "Lien footer (interne ou externe)" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "href": { "type": "string", "required": true },
+    "external": { "type": "boolean", "default": false }
+  }
+}

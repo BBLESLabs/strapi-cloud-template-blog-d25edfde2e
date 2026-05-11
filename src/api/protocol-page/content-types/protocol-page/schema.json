@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "protocol_pages",
+  "info": {
+    "singularName": "protocol-page",
+    "pluralName": "protocol-pages",
+    "displayName": "Protocol Page",
+    "description": "MANSSA® /protocol — index 5 primitives + manifeste thèse (DA-12)"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// PROTOCOL · 02", "pluginOptions": { "i18n": { "localized": true } } },
+    "title": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "intro": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "primitivesGrid": {
+      "type": "component",
+      "repeatable": true,
+      "component": "protocol.primitive-card",
+      "min": 5, "max": 5,
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "manifestoBlock": {
+      "type": "component",
+      "repeatable": false,
+      "component": "editorial.manifesto-block",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "seo": { "type": "component", "repeatable": false, "component": "shared.seo", "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

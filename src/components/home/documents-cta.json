@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_home_documents_ctas",
+  "info": { "displayName": "Documents CTA", "icon": "file-pdf", "description": "Section §08 Documents (Whitepaper + Litepaper)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// DOCUMENTS · 08" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" }
+  }
+}

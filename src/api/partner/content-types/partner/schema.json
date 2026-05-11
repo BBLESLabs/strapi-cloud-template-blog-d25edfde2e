@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "partners",
+  "info": {
+    "singularName": "partner",
+    "pluralName": "partners",
+    "displayName": "Partner",
+    "description": "MANSSA® institutional partners, regulators, tech allies"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "name": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": false } } },
+    "slug": { "type": "uid", "targetField": "name" },
+    "logo": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "category": { "type": "enumeration", "enum": ["sponsor", "investor", "regulator", "tech", "media", "legal"], "default": "tech" },
+    "description": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "url": { "type": "string", "pluginOptions": { "i18n": { "localized": false } } },
+    "featured": { "type": "boolean", "default": false }
+  }
+}

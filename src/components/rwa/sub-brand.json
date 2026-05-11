@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_rwa_sub_brands",
+  "info": { "displayName": "RWA Sub-Brand", "icon": "tags", "description": "Sous-marque $aAFRICA / $gAFRICA" },
+  "options": {},
+  "attributes": {
+    "ticker": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "phase": { "type": "string" },
+    "description": { "type": "text" },
+    "compliance": { "type": "string" }
+  }
+}

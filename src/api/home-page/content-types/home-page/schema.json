@@ -1,0 +1,41 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page",
+    "description": "MANSSA® homepage — Sovereign Hero cycle (DA-13 + DA-16) + sections doctrine"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// COVER · 01", "pluginOptions": { "i18n": { "localized": true } } },
+    "title": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "subtitle": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "lead": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "heroSlides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home.hero-slide",
+      "min": 3, "max": 5,
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "metricsBar": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.metrics-bar",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "home.thesis", "home.architecture", "home.heritage",
+        "home.primitives", "home.governance", "home.tokenomics",
+        "home.treasury-tier-block", "home.documents-cta", "home.brand-doctrine"
+      ],
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "seo": { "type": "component", "repeatable": false, "component": "shared.seo", "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "Footer",
+    "description": "MANSSA® site-wide footer"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "tagline": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "legalText": { "type": "string", "default": "© 2026 MANSSA Foundation. All rights reserved.", "pluginOptions": { "i18n": { "localized": true } } },
+    "groups": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.group",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "socialLinks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.social-link",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "disambiguationLine": {
+      "type": "string",
+      "default": "MANSSA® ≠ MANSA — Differentiated since 2026",
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

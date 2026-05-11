@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_treasury_tiers",
+  "info": { "displayName": "Treasury Tier", "icon": "layer-group", "description": "Tier P1-P5 (Acte #030 trajectoire à paliers)" },
+  "options": {},
+  "attributes": {
+    "level": { "type": "enumeration", "enum": ["P1", "P2", "P3", "P4", "P5"], "required": true },
+    "label": { "type": "string", "required": true },
+    "amountUsd": { "type": "string", "required": true },
+    "horizon": { "type": "string" },
+    "status": { "type": "enumeration", "enum": ["projected", "in-progress", "achieved"], "default": "projected" },
+    "description": { "type": "text" },
+    "highlighted": { "type": "boolean", "default": false }
+  }
+}

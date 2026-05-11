@@ -1,0 +1,32 @@
+{
+  "kind": "singleType",
+  "collectionName": "rwa_pages",
+  "info": {
+    "singularName": "rwa-page",
+    "pluralName": "rwa-pages",
+    "displayName": "RWA Page",
+    "description": "MANSSA® /rwa — Acte #019 sous-marques aAFRICA + gAFRICA"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// RWA · 06", "pluginOptions": { "i18n": { "localized": true } } },
+    "title": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "intro": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "subBrands": {
+      "type": "component",
+      "repeatable": true,
+      "component": "rwa.sub-brand",
+      "min": 2,
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "pipelines": {
+      "type": "component",
+      "repeatable": true,
+      "component": "rwa.pipeline",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "collateralizationRange": { "type": "string", "default": "130-150 %", "pluginOptions": { "i18n": { "localized": false } } },
+    "seo": { "type": "component", "repeatable": false, "component": "shared.seo", "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

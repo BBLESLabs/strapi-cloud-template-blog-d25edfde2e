@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_home_hero_slides",
+  "info": { "displayName": "Hero Slide", "icon": "image", "description": "Single slide in Hero cycle (DA-16: 5 pillar colors, MANSA pause prolongée)" },
+  "options": {},
+  "attributes": {
+    "pillar": { "type": "enumeration", "enum": ["mansa", "dao", "rwa", "ketzal", "launchlab"], "required": true },
+    "title": { "type": "string", "required": true },
+    "subtitle": { "type": "string" },
+    "ctaLabel": { "type": "string" },
+    "ctaHref": { "type": "string" },
+    "durationMs": { "type": "integer", "default": 4000, "min": 2000, "max": 10000 }
+  }
+}

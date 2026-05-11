@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_ketzal_oracle_bicouches",
+  "info": { "displayName": "Oracle Bicouche", "icon": "shield-alt", "description": "Oracle bicouche HSM Thales/Entrust + TEE Intel TDX/AMD SEV-SNP + Chainlink OCR" },
+  "options": {},
+  "attributes": {
+    "hsm": { "type": "string", "default": "HSM Thales/Entrust FIPS 140-2 Level 3" },
+    "tee": { "type": "string", "default": "TEE Intel TDX / AMD SEV-SNP" },
+    "bridge": { "type": "string", "default": "Chainlink OCR" },
+    "actReference": { "type": "string", "default": "Acte #027" }
+  }
+}

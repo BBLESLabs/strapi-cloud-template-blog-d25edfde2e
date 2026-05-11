@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_editorial_text_blocks",
+  "info": { "displayName": "Text Block", "icon": "paragraph", "description": "Bloc texte richtext générique" },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string" },
+    "body": { "type": "richtext", "required": true }
+  }
+}

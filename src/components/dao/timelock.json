@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_dao_timelocks",
+  "info": { "displayName": "DAO Timelock", "icon": "clock", "description": "Timelock dual-tier (proposals 48h / emergency 168h)" },
+  "options": {},
+  "attributes": {
+    "proposalsHours": { "type": "integer", "default": 48 },
+    "emergencyHours": { "type": "integer", "default": 168 }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_protocol_primitive_cards",
+  "info": { "displayName": "Primitive Card", "icon": "cube", "description": "5 primitives MANSSA — accent bordure gauche couleur pilier + titre H3 pilier (Hybride)" },
+  "options": {},
+  "attributes": {
+    "pillar": { "type": "enumeration", "enum": ["mansa", "dao", "rwa", "ketzal", "launchlab"], "required": true },
+    "tag": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text" },
+    "href": { "type": "string", "required": true },
+    "actName": { "type": "string", "default": "Acte #019" }
+  }
+}

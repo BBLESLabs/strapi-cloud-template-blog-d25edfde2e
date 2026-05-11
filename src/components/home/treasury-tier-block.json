@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_home_treasury_tier_blocks",
+  "info": { "displayName": "Treasury Tier Block", "icon": "coins", "description": "Section §07 trajectoire P1→P5 + P5 dramatique (source B sans pulse)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// TREASURY · 07" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" }
+  }
+}

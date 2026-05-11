@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_home_governance_blocks",
+  "info": { "displayName": "Governance Section", "icon": "balance-scale", "description": "Section §05 DAO renforcée Acte #028" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// GOVERNANCE · 05" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" }
+  }
+}

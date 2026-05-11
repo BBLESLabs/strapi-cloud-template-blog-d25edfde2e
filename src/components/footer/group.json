@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_footer_groups",
+  "info": { "displayName": "Footer Group", "icon": "list", "description": "Groupe de liens footer (Protocol / Governance / Resources / Legal)" },
+  "options": {},
+  "attributes": {
+    "heading": { "type": "string", "required": true },
+    "links": { "type": "component", "repeatable": true, "component": "footer.link" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_home_heritage_blocks",
+  "info": { "displayName": "Heritage Section", "icon": "landmark", "description": "Section §03b heritage Mansa Musa → MANSSA (source B)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// HERITAGE · 03b" },
+    "title": { "type": "string", "required": true },
+    "body": { "type": "richtext" },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "imageCaption": { "type": "string" }
+  }
+}

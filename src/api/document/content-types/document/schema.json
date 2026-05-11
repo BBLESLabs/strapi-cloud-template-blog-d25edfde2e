@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "documents",
+  "info": {
+    "singularName": "document",
+    "pluralName": "documents",
+    "displayName": "Document",
+    "description": "MANSSA® documents — Whitepaper, Litepaper, Pitch Decks, Acts, NDCs, LIVs"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "title": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "slug": { "type": "uid", "targetField": "title" },
+    "category": { "type": "enumeration", "enum": ["whitepaper", "litepaper", "pitch-deck", "act", "ndc", "liv", "report", "brand-book"], "required": true },
+    "description": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "file": { "type": "media", "multiple": false, "allowedTypes": ["files"], "required": true },
+    "version": { "type": "string", "pluginOptions": { "i18n": { "localized": false } } },
+    "language": { "type": "enumeration", "enum": ["en", "fr", "ar", "pt"], "default": "en" },
+    "accessLevel": { "type": "enumeration", "enum": ["public", "gated", "confidential"], "default": "public" },
+    "publishedDate": { "type": "date" }
+  }
+}

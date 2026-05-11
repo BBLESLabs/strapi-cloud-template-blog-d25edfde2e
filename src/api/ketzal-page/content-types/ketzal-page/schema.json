@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "ketzal_pages",
+  "info": {
+    "singularName": "ketzal-page",
+    "pluralName": "ketzal-pages",
+    "displayName": "KETZAL Page",
+    "description": "MANSSA® /ketzal — Acte #2026-K01 HPC infrastructure Casablanca"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// KETZAL · 05", "pluginOptions": { "i18n": { "localized": true } } },
+    "title": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": true } } },
+    "intro": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "phases": {
+      "type": "component",
+      "repeatable": true,
+      "component": "ketzal.phase",
+      "min": 4, "max": 4,
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "pueRange": { "type": "string", "default": "1.30 - 1.45", "pluginOptions": { "i18n": { "localized": false } } },
+    "gpuRoadmap": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ketzal.gpu-roadmap",
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "oracleArchitecture": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ketzal.oracle-bicouche",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "seo": { "type": "component", "repeatable": false, "component": "shared.seo", "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

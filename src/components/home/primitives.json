@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_home_primitives_blocks",
+  "info": { "displayName": "Primitives Section", "icon": "cubes", "description": "Section §04 cinq primitives accent bordure pilier (Hybride)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// PRIMITIVES · 04" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team_members",
+  "info": {
+    "singularName": "team-member",
+    "pluralName": "team-members",
+    "displayName": "Team Member",
+    "description": "MANSSA® team members — Article 5 #4 garde-fou: pas de portrait Sponsor/Durrand sans validation"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "firstName": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": false } } },
+    "lastName": { "type": "string", "required": true, "pluginOptions": { "i18n": { "localized": false } } },
+    "role": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "bio": { "type": "text", "pluginOptions": { "i18n": { "localized": true } } },
+    "photo": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "linkedin": { "type": "string", "pluginOptions": { "i18n": { "localized": false } } },
+    "order": { "type": "integer", "default": 0, "pluginOptions": { "i18n": { "localized": false } } }
+  }
+}

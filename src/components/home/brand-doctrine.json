@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_home_brand_doctrine_blocks",
+  "info": { "displayName": "Brand Doctrine", "icon": "trademark", "description": "Section §09 marque MANSSA® double-s + 8 principes anti-ZiG" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// BRAND · 09" },
+    "title": { "type": "string", "required": true },
+    "body": { "type": "richtext" }
+  }
+}

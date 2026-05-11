@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_launchlab_cohorts",
+  "info": { "displayName": "LaunchLab Cohort", "icon": "users", "description": "Cohort accelerator LaunchLab" },
+  "options": {},
+  "attributes": {
+    "season": { "type": "string", "required": true },
+    "year": { "type": "integer", "required": true },
+    "description": { "type": "text" },
+    "projectsCount": { "type": "integer" }
+  }
+}

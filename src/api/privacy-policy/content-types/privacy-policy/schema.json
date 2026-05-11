@@ -1,0 +1,19 @@
+{
+  "kind": "singleType",
+  "collectionName": "privacy_policies",
+  "info": {
+    "singularName": "privacy-policy",
+    "pluralName": "privacy-policies",
+    "displayName": "Privacy Policy",
+    "description": "MANSSA® privacy — original text from scratch (n4-e-legal Phase 1.5 — Cardano copy rejected)"
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "title": { "type": "string", "required": true, "default": "Privacy Policy", "pluginOptions": { "i18n": { "localized": true } } },
+    "intro": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "body": { "type": "richtext", "pluginOptions": { "i18n": { "localized": true } } },
+    "lastUpdated": { "type": "datetime", "pluginOptions": { "i18n": { "localized": false } } },
+    "seo": { "type": "component", "repeatable": false, "component": "shared.seo", "pluginOptions": { "i18n": { "localized": true } } }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_editorial_eyebrow_sections",
+  "info": { "displayName": "Eyebrow Section", "icon": "tag", "description": "Eyebrow canonique // SECTION · NN couleur DAO" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "number": { "type": "string" }
+  }
+}

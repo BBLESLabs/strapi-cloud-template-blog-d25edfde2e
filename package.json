@@ -1,8 +1,8 @@
 {
-  "name": "my-app-name",
+  "name": "manssa-strapi-cms",
   "version": "0.1.0",
   "private": true,
-  "description": "A Strapi application",
+  "description": "MANSSA® Strapi 5 CMS — Sovereign content types EN+FR",
   "scripts": {
     "build": "strapi build",
     "deploy": "strapi deploy",

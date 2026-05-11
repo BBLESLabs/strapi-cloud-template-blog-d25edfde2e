@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_home_architecture_blocks",
+  "info": { "displayName": "Architecture Section", "icon": "building", "description": "Section §03 architecture tri-juridictionnelle (source A)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// ARCHITECTURE · 03" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" }
+  }
+}

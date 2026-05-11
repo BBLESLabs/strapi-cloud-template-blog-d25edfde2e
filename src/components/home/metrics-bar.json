@@ -1,0 +1,8 @@
+{
+  "collectionName": "components_home_metrics_bars",
+  "info": { "displayName": "Metrics Bar", "icon": "th", "description": "Hero metrics bar (3-4 stats sub-hero)" },
+  "options": {},
+  "attributes": {
+    "metrics": { "type": "component", "repeatable": true, "component": "home.metric", "min": 3, "max": 5 }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_dao_dispositions",
+  "info": { "displayName": "DAO Disposition", "icon": "gavel", "description": "Disposition Acte #028 (anti-whale, quorum, timelock, Security Council, etc.)" },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text" },
+    "value": { "type": "string" },
+    "actReference": { "type": "string", "default": "Acte #028" }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_home_tokenomics_blocks",
+  "info": { "displayName": "Tokenomics Section", "icon": "chart-pie", "description": "Section §06 tokenomics donut SVG 35/25/15/10/10/5 (source B)" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string", "default": "// TOKENOMICS · 06" },
+    "title": { "type": "string", "required": true },
+    "intro": { "type": "richtext" },
+    "noteOpposable": { "type": "string", "default": "Acte #019 — non négociable" }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_ketzal_phases",
+  "info": { "displayName": "KETZAL Phase", "icon": "rocket", "description": "Phase 0-3 HPC roadmap" },
+  "options": {},
+  "attributes": {
+    "phase": { "type": "enumeration", "enum": ["0", "1", "2", "3"], "required": true },
+    "label": { "type": "string", "required": true },
+    "description": { "type": "text" },
+    "horizon": { "type": "string" }
+  }
+}

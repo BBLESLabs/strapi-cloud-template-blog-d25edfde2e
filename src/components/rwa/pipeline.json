@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_rwa_pipelines",
+  "info": { "displayName": "RWA Pipeline", "icon": "stream", "description": "Pipeline produit RWA (cocoa, coffee, vanilla, gold)" },
+  "options": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "origin": { "type": "string" },
+    "description": { "type": "text" },
+    "status": { "type": "enumeration", "enum": ["pilot", "production", "scaling"], "default": "pilot" }
+  }
+}
